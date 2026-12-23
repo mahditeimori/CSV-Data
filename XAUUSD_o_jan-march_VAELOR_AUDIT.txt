@@ -1,0 +1,23 @@
+﻿VAELOR MAIN TICK CSV AUDIT
+==========================
+File: D:\data ticks\VAELOR_Read_Main_CSV_Tool\VAELOR_Read_Main_CSV\XAUUSD_o_jan-march.csv
+File size GB: 0.844
+Delimiter: TAB
+Header: <DATE>	<TIME>	<BID>	<ASK>	<LAST>	<VOLUME>	<FLAGS>
+Rows: 20189829
+First timestamp: NOT FOUND
+Last timestamp: NOT FOUND
+Bad/malformed rows: 20189829
+Rows with Bid AND Ask: 19911422
+Bid only: 146775
+Ask only: 131632
+Neither: 0
+Out-of-order timestamps: 0
+Consecutive duplicate timestamps: 0
+
+MONTHLY ROW COUNTS
+
+FLAGS COUNTS
+2 : 146775
+4 : 131632
+6 : 19911422
